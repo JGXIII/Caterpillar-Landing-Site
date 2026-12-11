@@ -97,7 +97,7 @@
 
   <h2 id="s3">3. Signing in</h2>
   <p>Caterpillar uses an account so your history survives losing or changing a
-  phone. You can create one two ways:</p>
+  phone. You can create one three ways:</p>
   <ul>
     <li><strong>Sign in with Apple.</strong> We receive an anonymous Apple
     identifier and, on first sign-in only, the name and email you approve,
@@ -105,6 +105,10 @@
     password.</li>
     <li><strong>Sign in with Google.</strong> We receive your Google account
     identifier and email address. We never see your Google password.</li>
+    <li><strong>Email and password.</strong> We keep your email address so you
+    can sign in and reset your password, and send it emails only for that.
+    Your password is stored by our backend provider (Supabase) as a one-way
+    hash, so nobody, us included, can read it.</li>
   </ul>
 
   <h2 id="s4">4. AI photo and text analysis</h2>
